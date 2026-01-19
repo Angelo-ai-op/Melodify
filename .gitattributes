@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melodify - Your Sonic Playground</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/player.js"></script>
+    <script src="components/theme-toggle.js"></script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-8">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Sidebar -->
+            <aside class="w-full lg:w-1/4">
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 sticky top-8">
+                    <h2 class="text-xl font-bold mb-4">Library</h2>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"><i data-feather="music"></i> All Songs</a></li>
+                        <li><a href="#" class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"><i data-feather="heart"></i> Favorites</a></li>
+                        <li><a href="#" class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"><i data-feather="clock"></i> Recently Played</a></li>
+                        <li><a href="#" class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"><i data-feather="list"></i> Playlists</a></li>
+                    </ul>
+                    
+                    <div class="mt-8">
+                        <h3 class="font-semibold mb-3">Playlists</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"><i data-feather="disc"></i> Workout Mix</a></li>
+                            <li><a href="#" class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"><i data-feather="moon"></i> Sleep Sounds</a></li>
+                            <li><a href="#" class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"><i data-feather="sun"></i> Morning Vibes</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+            
+            <!-- Main Content -->
+            <div class="w-full lg:w-3/4">
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 mb-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h1 class="text-2xl font-bold">Recently Added</h1>
+                        <div class="flex gap-2">
+                            <button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700">
+                                <i data-feather="search"></i>
+                            </button>
+                            <button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700">
+                                <i data-feather="filter"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <!-- Song Cards -->
+                        <div class="bg-gray-50 dark:bg-gray-700 rounded-lg p-4 hover:shadow-md transition-shadow">
+                            <div class="relative mb-3">
+                                <img src="http://static.photos/music/640x360/1" alt="Album Cover" class="w-full rounded-lg aspect-square object-cover">
+                                <button class="absolute bottom-2 right-2 bg-indigo-600 text-white p-3 rounded-full hover:bg-indigo-700 transition-colors">
+                                    <i data-feather="play"></i>
+                                </button>
+                            </div>
+                            <h3 class="font-semibold">Midnight Memories</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">The Dreamers</p>
+                        </div>
+                        
+                        <div class="bg-gray-50 dark:bg-gray-700 rounded-lg p-4 hover:shadow-md transition-shadow">
+                            <div class="relative mb-3">
+                                <img src="http://static.photos/music/640x360/2" alt="Album Cover" class="w-full rounded-lg aspect-square object-cover">
+                                <button class="absolute bottom-2 right-2 bg-indigo-600 text-white p-3 rounded-full hover:bg-indigo-700 transition-colors">
+                                    <i data-feather="play"></i>
+                                </button>
+                            </div>
+                            <h3 class="font-semibold">Electric Dreams</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Neon Waves</p>
+                        </div>
+                        
+                        <div class="bg-gray-50 dark:bg-gray-700 rounded-lg p-4 hover:shadow-md transition-shadow">
+                            <div class="relative mb-3">
+                                <img src="http://static.photos/music/640x360/3" alt="Album Cover" class="w-full rounded-lg aspect-square object-cover">
+                                <button class="absolute bottom-2 right-2 bg-indigo-600 text-white p-3 rounded-full hover:bg-indigo-700 transition-colors">
+                                    <i data-feather="play"></i>
+                                </button>
+                            </div>
+                            <h3 class="font-semibold">Sunset Boulevard</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Coastal Drive</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6">
+                    <h2 class="text-xl font-bold mb-4">Your Top Mixes</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg p-4 aspect-square flex flex-col justify-end">
+                            <h3 class="font-bold text-white">Chill Vibes</h3>
+                            <p class="text-sm text-white/80">Your relaxing mix</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-red-500 to-orange-500 rounded-lg p-4 aspect-square flex flex-col justify-end">
+                            <h3 class="font-bold text-white">Workout Power</h3>
+                            <p class="text-sm text-white/80">Energy booster</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-green-500 to-teal-500 rounded-lg p-4 aspect-square flex flex-col justify-end">
+                            <h3 class="font-bold text-white">Focus Flow</h3>
+                            <p class="text-sm text-white/80">Concentration mix</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-yellow-500 to-pink-500 rounded-lg p-4 aspect-square flex flex-col justify-end">
+                            <h3 class="font-bold text-white">Party Starters</h3>
+                            <p class="text-sm text-white/80">Get the party going</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <custom-player></custom-player>
+    
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html># Auto detect text files and perform LF normalization
+* text=auto
